@@ -6,6 +6,6 @@ with open("file.txt","r") as f:
 new_content= content.replace("Donkey", "######")
 
 with open("file.txt", "w") as f:
-    content=f.write(content)
+    content=f.write(new_content)
 
 
